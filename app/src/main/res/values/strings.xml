@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Lost &amp; Found</string>
+    <string name="home_subtitle">Post lost or found items, filter by category, and remove posts when they are resolved.</string>
+    <string name="add_new_post">Add New Post</string>
+    <string name="filter_by_category">Filter by category</string>
+    <string name="recent_posts">Recent posts</string>
+    <string name="empty_state_default">No posts yet. Add the first lost or found item.</string>
+    <string name="empty_state_filtered">No posts found in %1$s.</string>
+    <string name="posted_on">Posted on %1$s</string>
+    <string name="create_post">Create a lost/found post</string>
+    <string name="post_type_lost">Lost</string>
+    <string name="post_type_found">Found</string>
+    <string name="item_name_label">Item name</string>
+    <string name="item_name_hint">e.g. Black wallet</string>
+    <string name="category_label">Category</string>
+    <string name="location_label">Location</string>
+    <string name="location_hint">Where was it lost or found?</string>
+    <string name="contact_name_label">Contact name</string>
+    <string name="contact_name_hint">Who should be contacted?</string>
+    <string name="contact_phone_label">Contact phone</string>
+    <string name="contact_phone_hint">Best phone number</string>
+    <string name="description_label">Description</string>
+    <string name="description_hint">Add clear identifying details.</string>
+    <string name="image_label">Image</string>
+    <string name="image_preview">Selected item image</string>
+    <string name="choose_image">Choose Image</string>
+    <string name="save_post">Save Post</string>
+    <string name="post_saved">Post saved successfully.</string>
+    <string name="mark_as_resolved">Mark as resolved and remove post</string>
+    <string name="resolve_dialog_title">Remove this post?</string>
+    <string name="resolve_dialog_message">Use this when the item has been returned to its owner.</string>
+    <string name="delete_post">Delete Post</string>
+    <string name="post_deleted">Post removed from the list.</string>
+    <string name="item_not_found">This post could not be found.</string>
+    <string name="validation_post_type">Please choose Lost or Found.</string>
+    <string name="validation_item_name">Please enter the item name.</string>
+    <string name="validation_description">Please enter a description.</string>
+    <string name="validation_location">Please enter a location.</string>
+    <string name="validation_contact_name">Please enter a contact name.</string>
+    <string name="validation_contact_phone">Please enter a contact phone number.</string>
+    <string name="validation_image">Please choose an image for the post.</string>
+
+    <string-array name="categories">
+        <item>Electronics</item>
+        <item>Pets</item>
+        <item>Wallets</item>
+        <item>Keys</item>
+        <item>Bags</item>
+        <item>Clothing</item>
+        <item>Documents</item>
+        <item>Jewellery</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="categories_with_all">
+        <item>All Categories</item>
+        <item>Electronics</item>
+        <item>Pets</item>
+        <item>Wallets</item>
+        <item>Keys</item>
+        <item>Bags</item>
+        <item>Clothing</item>
+        <item>Documents</item>
+        <item>Jewellery</item>
+        <item>Other</item>
+    </string-array>
+</resources>
